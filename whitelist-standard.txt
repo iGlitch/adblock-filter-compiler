@@ -1,6 +1,6 @@
 # Title: Glitch Compiled Whitelist
 # Description: Python script that generates adblock filters by combining whitelists, host files, and domain lists.
-# Last Modified: 2026-12-05 00:24:45 
+# Last Modified: 2026-12-05 23:40:00 
 # Domain Count: 78
 # Duplicates Removed: 0
 # Domains Compressed: 14
@@ -18,8 +18,8 @@
 @@||cdn.embedly.com^
 @@||cdn.staticfile.org^
 @@||cdn.vidible.tv^
-@@||cdn2.optimizely.com^
-@@||cloudflare.com^
+@@||cdn3.optimizely.com^
+@@||cdnjs.cloudflare.com^
 @@||cock.li^
 @@||codeload.github.com^
 @@||crl.tivuon.tv^
@@ -42,15 +42,15 @@
 @@||hrpassport.com^
 @@||i.ibb.co^
 @@||i.imgur.com^
-@@||i1.ytimg.com^
+@@||i.ytimg.com^
 @@||imagesak.secureserver.net^
 @@||intercom.io^
 @@||ip.me^
 @@||j.mp^
 @@||jsdelivr.net^
 @@||lan3rd.line.me^
-@@||litter.catbox.moe^
-@@||live.com^
+@@||litterbox.catbox.moe^
+@@||login.live.com^
 @@||login.microsoftonline.com^
 @@||maxcdn.bootstrapcdn.com^
 @@||mqtt-mini.facebook.com^
